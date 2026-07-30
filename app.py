@@ -88,8 +88,7 @@ May all your dreams come true ❤️
 """, unsafe_allow_html=True)
 
 st.write("")
-st.write("To my world happiest born day the person who is make my life greatfull and always support to me in everything. Babe i always love you till the life end my lifeline you are the best person of my life
-🎂")
+st.write("To my world happiest born day the person who is make my life greatfull and always support to me in everything. Babe i always love you till the life end my lifeline you are the best person of my life🎂")
 
 # Birthday person's name
 name = st.text_input(
