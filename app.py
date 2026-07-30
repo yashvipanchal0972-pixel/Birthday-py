@@ -93,7 +93,7 @@ st.write("To my world happiest born day the person who is make my life greatfull
 # Birthday person's name
 name = st.text_input(
     "Enter the birthday oooji's name:",
-    placeholder="Type name here...
+    placeholder="Type name here..."  
 )
 
 if name:
