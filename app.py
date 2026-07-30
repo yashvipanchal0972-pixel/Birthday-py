@@ -3,7 +3,7 @@ import streamlit as st
 
 # Page settings
 st.set_page_config(
-    page_title="Happy Birthday!",
+    page_title="Happy Birthday Oooooojiiiii!",
     page_icon="🎂",
     layout="centered"
 )
@@ -88,16 +88,17 @@ May all your dreams come true ❤️
 """, unsafe_allow_html=True)
 
 st.write("")
-st.write("Welcome to this special digital birthday celebration! 🎂")
+st.write("To my world happiest born day the person who is make my life greatfull and always support to me in everything. Babe i always love you till the life end my lifeline you are the best person of my life
+🎂")
 
 # Birthday person's name
 name = st.text_input(
-    "Enter the birthday star's name:",
-    placeholder="Type name here..."
+    "Enter the birthday oooji's name:",
+    placeholder="Type name here...
 )
 
 if name:
-    st.success(f"🌟 Wishing you the happiest of days, {name}! 🌟")
+    st.success(f"Mahadev bless you sweetheart I hope you get more sucess in life and get the thing you need and stay with me always  , {name}! 🌟")
 
 # Secret question
 st.subheader("🎁 Your Virtual Gift")
